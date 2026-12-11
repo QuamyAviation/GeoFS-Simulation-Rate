@@ -19,3 +19,6 @@ Using 64x and 128x while manuvering the airplane hard may cause loss of control,
 - Alt + - (speed down)
 - Alt + = (speed up)
 - Alt + 1 to 8 (presets)
+
+## How to install?
+Open Inspect by right clicking, click on console tab, paste the code, and you're done
