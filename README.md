@@ -1,8 +1,8 @@
 # GeoFS Simulation Rate
 
-Are you tired of long flights and you want to skip this by wanting a faster rate of simulation? Here it is. From hours to minutes, minutes to seconds. That's it, no exceptions. I made this from Gemini AI, because I sucked at coding. 
+Are you tired flying a long flight and you want to skip this by wanting a faster rate of simulation? Here it is. From hours to minutes, minutes to seconds. That's it, no exceptions. You could take an international flight in just many minutes, or even regional flight in just several seconds!  I made this from Gemini AI, because I sucked at coding. 
 
-## **Here are the rates in this code:**
+## **Here are the rates in this addon:**
 - 1x = normal
 - 2x = 2 times faster
 - 4x = 4 times faster
@@ -25,7 +25,6 @@ Using 64x and 128x while manuvering the airplane hard may cause loss of control,
 - Open GeoFS
 - Open Inspect by right clicking
 - Click on console tab
-- Type allow pasting (if haven't)
-- Paste the code
+- Paste the code (type allow pasting if haven't)
 - Enjoy!
 
