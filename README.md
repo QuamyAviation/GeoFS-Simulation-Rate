@@ -21,7 +21,8 @@ Using 64x and 128x while manuvering the airplane hard may cause loss of control,
 - Alt + 1 to 8 (presets)
 
 ## How to install?
-- Click on user.js and copy the code
+**MAKE SURE YOU'RE IN PC**
+- Click on main.js and copy the code
 - Open GeoFS
 - Open Inspect by right clicking
 - Click on console tab
